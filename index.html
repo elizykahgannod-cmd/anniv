@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Happy Anniversary 💌</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Floating decorations -->
+  <div class="sky" aria-hidden="true">
+    <span style="--x:8%;--d:14s;--s:2.2rem">☁️</span>
+    <span style="--x:78%;--d:18s;--s:3rem">☁️</span>
+    <span style="--x:22%;--d:11s;--s:1.4rem">✨</span>
+    <span style="--x:62%;--d:13s;--s:1.2rem">💗</span>
+    <span style="--x:90%;--d:16s;--s:1.6rem">⭐</span>
+    <span style="--x:42%;--d:20s;--s:1.3rem">🌷</span>
+    <span style="--x:3%;--d:17s;--s:1.5rem">🦋</span>
+    <span style="--x:55%;--d:15s;--s:1.1rem">✨</span>
+  </div>
+
+  <!-- 1. LOGIN -->
+  <main id="login" class="view">
+    <form id="loginForm" class="login-card" autocomplete="off">
+      <div class="mascot" aria-hidden="true">💌</div>
+      <h1 id="loginTitle">Our Little Love Story</h1>
+      <p class="hint">Enter your name and our special password to open the journal.</p>
+
+      <label for="name">Name</label>
+      <input id="name" type="text" required placeholder="Enter your name">
+
+      <label for="pass">Password</label>
+      <input id="pass" type="password" required placeholder="Enter password">
+
+      <p id="loginError" class="error" role="alert"></p>
+      <button type="submit" class="btn">Open Journal</button>
+    </form>
+  </main>
+
+  <!-- 2. JOURNAL -->
+  <main id="journal" class="view hidden">
+    <header class="top">
+      <p id="greeting"></p>
+      <button id="logout" class="link-btn">Log out</button>
+    </header>
+
+    <section class="book">
+      <article id="page" class="page"></article>
+    </section>
+
+    <nav class="controls">
+      <button id="prev" class="btn small" aria-label="Previous page">◀ Previous</button>
+      <span id="indicator" aria-live="polite"></span>
+      <button id="next" class="btn small" aria-label="Next page">Next ▶</button>
+    </nav>
+    <button id="add" class="btn ghost">＋ Add a New Page</button>
+    <p id="toast" class="toast" role="status"></p>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/journal.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
